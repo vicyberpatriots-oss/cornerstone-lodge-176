@@ -593,7 +593,7 @@ p + p {
 }
 
 .wm-portrait-wrap {
-  max-width: 390px;
+  max-width: 270px;
   margin-inline: auto;
 }
 
@@ -613,12 +613,12 @@ p + p {
 
 .wm-spotlight {
   display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 2.25rem;
+  grid-template-columns: 175px 1fr;
+  gap: 1.85rem;
   align-items: center;
-  max-width: 720px;
+  max-width: 640px;
   margin: 0 auto 3.25rem;
-  padding: 1.75rem;
+  padding: 1.5rem;
   background-color: var(--color-linen);
   border: 1px solid var(--color-rule);
 }
@@ -644,7 +644,7 @@ p + p {
   }
 
   .wm-spotlight-media {
-    max-width: 260px;
+    max-width: 200px;
     margin-inline: auto;
   }
 }
